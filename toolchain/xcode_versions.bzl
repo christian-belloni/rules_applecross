@@ -18,7 +18,7 @@ XCODE_VERSIONS = {
     "27.2": struct(
         build = "27B52",
         xip_sha256 = "c28b05526225394fa4017d7f9919c1c898822713edca68872cb4701599f01978",
-        sdk_sha256 = "7e3f7278873b0b1abc399b0f1380a466a7949e72fc20db2394b78227f5ea6918",
+        sdk_sha256 = "93ea8d9ef7812775ea87b2b4f3c4e36af7848fee11d4afdfc54e147a943cd2a3",
         swift_version = "6.4.2",
     ),
 }
